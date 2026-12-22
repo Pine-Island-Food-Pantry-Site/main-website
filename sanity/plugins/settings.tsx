@@ -3,7 +3,7 @@
  */
 
 import type { DocumentDefinition } from 'sanity'
-import type { StructureResolver } from 'sanity/desk'
+import type { StructureResolver } from 'sanity/structure'
 
 export const singletonPlugin = (types: string[]) => {
 	return {
@@ -32,14 +32,14 @@ export const singletonPlugin = (types: string[]) => {
 	}
 }
 
-// The StructureResolver is how we're changing the DeskTool structure to linking to document (named Singleton)
+// The StructureResolver is how we're changing the Structure tool to linking to document (named Singleton)
 // like how "Home" is handled.
 export const pageStructure = (
 	typeDefArray: DocumentDefinition[],
 ): StructureResolver => {
 	return (S) => {
 		// Goes through all of the singletons that were provided and translates them into something the
-		// Desktool can understand
+		// Structure tool can understand
 		const singletonItems = typeDefArray.map((typeDef) => {
 			return S.listItem()
 				.title(typeDef.title!)
