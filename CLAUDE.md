@@ -17,7 +17,7 @@ This is the main website for **The Pine Island Food Pantry**, a non-profit organ
 | Framework | Next.js 16 (App Router, Turbopack) |
 | Runtime | Node.js 26 (pinned via `engines` in `package.json`) |
 | Language | TypeScript 7 (`tsc` CLI) |
-| CMS | Sanity v6 (`sanity` 6.21) |
+| CMS | Sanity v7 (`sanity` 7.1) |
 | Styling | Tailwind CSS v4 + CSS Modules |
 | Linter/Formatter | Biome 2.6 |
 | Type checker | TypeScript (`tsc --noEmit`), also run by `next build` |
@@ -222,7 +222,7 @@ const { data } = await loadQuery<PostPayload>(postBySlugQuery, { slug })
 
 ## Deployment
 
-- **Vercel** (primary): Connect repo, set env vars, deploy automatically on push to `main`. Node.js is pinned to `26.x` by `engines.node` in `package.json`, which overrides the Project Settings value. The pinned Node must stay at 22.12 or newer, which `sanity` 6.21, `@portabletext/react` 8, and `@sanity/visual-editing` 6 require.
+- **Vercel** (primary): Connect repo, set env vars, deploy automatically on push to `main`. Node.js is pinned to `26.x` by `engines.node` in `package.json`, which overrides the Project Settings value. The pinned Node must stay at 22.21 or newer, which `sanity` 7 requires.
 - **Netlify** (alternative): `netlify.toml` declares the Sanity incoming-hook template.
 - TypeScript type errors fail production builds. `typescript.ignoreBuildErrors` is not set in `next.config.mjs`, so this applies on every host. Fix them locally with `npm run type-check` before pushing.
 

@@ -1,37 +1,28 @@
 import { ArrowRightIcon } from '@sanity/icons/ArrowRight'
-import { Box, Flex, Text } from '@sanity/ui'
+import { Box, Flex } from '@sanity/ui'
 import { useCallback, useMemo } from 'react'
-import {
-	type FieldMember,
-	MemberField,
-	type ObjectInputProps,
-	type RenderFieldCallback,
-} from 'sanity'
+import type { ObjectInputProps, RenderFieldCallback } from 'sanity'
 
 export function DurationInput(props: ObjectInputProps) {
-	const { members, renderInput, renderItem, renderPreview } = props
+	const { members, renderDefault } = props
 
-	const fieldMembers = useMemo(
-		() => members.filter((mem) => mem.kind === 'field') as FieldMember[],
+	const pubDateMembers = useMemo(
+		() =>
+			members.filter(
+				(mem) => mem.kind === 'field' && mem.name === 'publishedAt',
+			),
 		[members],
 	)
-
-	const pubDate = fieldMembers.find((mem) => mem.name === 'publishedAt')
 
 	const renderField: RenderFieldCallback = useCallback(
 		(props) => props.children,
 		[],
 	)
 
-	const renderProps = useMemo(
-		() => ({ renderField, renderInput, renderItem, renderPreview }),
-		[renderField, renderInput, renderItem, renderPreview],
-	)
-
 	return (
 		<Flex align="center" gap={3}>
 			<Box flex={1}>
-				{pubDate && <MemberField {...renderProps} member={pubDate} />}
+				{renderDefault({ ...props, members: pubDateMembers, renderField })}
 			</Box>
 			<ArrowRightIcon />
 		</Flex>
