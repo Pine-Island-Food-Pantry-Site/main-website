@@ -1,0 +1,5 @@
+ok we need to update next js and the rest of the deps
+
+---
+
+yes commit it and open a PR

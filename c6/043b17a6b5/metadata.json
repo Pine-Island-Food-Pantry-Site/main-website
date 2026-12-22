@@ -1,0 +1,53 @@
+{
+  "cli_version": "0.12.3-nightly.202610300619.cea1b3cee",
+  "checkpoint_id": "c6043b17a6b5",
+  "strategy": "manual-commit",
+  "branch": "chore/deps-2026-12-22",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "CLAUDE.md",
+    "biome.json",
+    "package-lock.json",
+    "package.json",
+    "sanity.config.ts",
+    "sanity/plugins/settings.tsx",
+    "sanity/schemas/objects/duration/DurationInput.tsx"
+  ],
+  "sessions": [
+    {
+      "metadata": "/c6/043b17a6b5/0/metadata.json",
+      "transcript": "/c6/043b17a6b5/0/full.jsonl",
+      "compact_transcript": "/c6/043b17a6b5/0/transcript.jsonl",
+      "content_hash": "/c6/043b17a6b5/0/content_hash.txt",
+      "prompt": "/c6/043b17a6b5/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 38,
+    "cache_creation_tokens": 126877,
+    "cache_read_tokens": 1777558,
+    "output_tokens": 23146,
+    "api_call_count": 17,
+    "subagent_tokens": {
+      "input_tokens": 12,
+      "cache_creation_tokens": 80457,
+      "cache_read_tokens": 140071,
+      "output_tokens": 41232,
+      "api_call_count": 6
+    }
+  },
+  "redaction": {
+    "replacements": 21,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 18,
+      "credentialed_uri": 0,
+      "entropy": 0,
+      "key_context": 3,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}

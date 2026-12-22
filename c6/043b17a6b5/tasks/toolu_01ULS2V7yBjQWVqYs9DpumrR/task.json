@@ -1,0 +1,18 @@
+{
+  "tool_use_id": "toolu_01ULS2V7yBjQWVqYs9DpumrR",
+  "agent_id": "ad9475c5d775fe374",
+  "subagent_type": "web-fetch",
+  "task_description": "Read Sanity v7 changelog",
+  "files": [
+    "next-env.d.ts"
+  ],
+  "token_usage": {
+    "input_tokens": 12,
+    "cache_creation_tokens": 80457,
+    "cache_read_tokens": 140071,
+    "output_tokens": 41232,
+    "api_call_count": 6
+  },
+  "started_at": "2026-12-22T16:42:55.927221413-05:00",
+  "completed_at": "2026-12-22T16:42:55.927327499-05:00"
+}
